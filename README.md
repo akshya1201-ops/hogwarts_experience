@@ -12,9 +12,13 @@ Choose **Spell Studies**, open a spell lesson, then tap its **Cast [spell]** but
 
 Use **Music Off / Music On** in the top bar for an original, layered magical score with bell and string-like tones. Knocking on a room door plays a short knock, and each cast spell has its own sound effect. Browser audio begins only after you interact with the page. The score is original audio for this experience, not the film soundtrack.
 
+## Four school years
+
+The student record tracks four school years with distinct goals, tasks, palettes, and year badges. Year 1 focuses on the wand, Lumos, Pepper-Up, and the first relic; Year 2 adds castle exploration, a library challenge, Wingardium Leviosa, a Calming Draught, and more relic clues; Year 3 brings Expecto Patronum, the Dueling Hall, and the next Horcrux trail; Year 4 includes the advanced tonic, a Quidditch or friends’ relic-run victory, and all seven Horcruxes. Tasks count only after their matching activity succeeds. Completing every goal opens a Year Complete celebration, Christmas Break, and a promotion ceremony. Progress and badges save in this browser.
+
 ## Your main objective
 
-Open **Adventure Mode** to follow the seven-level Horcrux hunt. Recover a relic at each step by completing its activity: visit the wand shop, speak a charm, brew the pictured Pepper-Up recipe, solve a library clue, float a sealed object, play a team Quidditch match against AI, then follow Hagrid’s clue. At the cottage, keep talking with Hagrid, inspect the enormous tracks and pumpkin patch, stay by the fire, or return to the castle. The relic board saves your progress in this browser.
+Open **Adventure Mode** to follow the seven-level Horcrux hunt. Recover each relic by completing its activity: visit the wand shop, cast a charm, brew the pictured Pepper-Up recipe, solve a library clue, float a sealed object, play a team Quidditch match against AI, then follow Hagrid’s clue. At the cottage, keep talking with Hagrid, inspect the enormous tracks and pumpkin patch, stay by the fire, or return to the castle. The relic board saves your progress in this browser and feeds the school-year goals.
 
 ## Potions class
 
