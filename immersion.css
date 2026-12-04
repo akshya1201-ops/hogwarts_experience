@@ -1,0 +1,44 @@
+/* Cinematic, room-first home and exploration styling. */
+.home-hero{min-height:530px;border:0;border-radius:0;margin:-2px -2px 0;box-shadow:inset 0 -60px 70px #10101766;background-position:center 43%;}
+.home-hero:after{opacity:.34;animation-duration:7s}
+.home-hero .hero-copy{max-width:690px}
+.home-hero .display{max-width:700px;font-size:clamp(54px,7.2vw,92px)}
+.home-hero .display em{font-size:.68em;letter-spacing:.04em;margin-top:9px}
+.home-hero .lead{max-width:470px;color:#d2cbd0}
+.welcome-feast{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(260px,.85fr);gap:34px;align-items:center;margin:42px 0 48px}
+.feast-image{height:310px;position:relative;overflow:hidden;background:#191820;box-shadow:0 22px 60px #0007}
+.feast-image>.room-scene{width:100%;height:100%;object-fit:cover;object-position:center 52%;animation:feastPhotoDrift 32s ease-in-out infinite alternate}
+.feast-image:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,#111017e8,transparent);pointer-events:none}
+.feast-image-caption{position:absolute;z-index:1;left:22px;right:20px;bottom:18px;display:grid;gap:7px;text-shadow:0 2px 10px #000}
+.feast-image-caption span{color:#e5c989;font-size:8px;letter-spacing:.19em}
+.feast-image-caption b{font:400 21px var(--serif);color:#f4ead6}
+.feast-copy{padding:12px 0}
+.feast-copy h2{font:500 clamp(31px,3.4vw,45px)/1.06 var(--serif);margin:13px 0 12px;letter-spacing:-.02em}
+.feast-copy h2 em{color:var(--gold2);font-weight:400}
+.feast-copy p{color:#b7b2b8;font-size:12px;line-height:1.85;max-width:380px}
+.feast-copy .text-link{padding:11px 0;margin-top:8px;color:var(--gold2);letter-spacing:.11em;font-size:9px}
+.home-quest{margin:0 0 45px;padding:21px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.home-quest h2{font:500 28px var(--serif);margin:7px 0 4px}
+.home-quest p{font-size:10px;color:var(--muted);margin:0}
+.home-quest .button{flex:0 0 auto}
+.home-first-steps{padding:0 0 18px}
+.first-step-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:15px;border-top:1px solid var(--line)}
+.first-step-links button{min-height:68px;display:grid;grid-template-columns:28px 1fr 15px;align-items:center;gap:8px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 9px;color:var(--cream);transition:background .2s}
+.first-step-links button+button{border-left:1px solid var(--line)}
+.first-step-links button:hover{background:linear-gradient(90deg,#d6b87812,transparent);color:var(--gold2)}
+.first-step-links button span{font:italic 13px var(--serif);color:#a58b59}
+.first-step-links button b{font:500 11px var(--serif)}
+.first-step-links button i{font-style:normal;color:#9b8c6d;font-size:12px}
+.hall-doors .hall-door{background:transparent;border-color:transparent;border-radius:0;box-shadow:none}
+.hall-doors .hall-door:hover{background:linear-gradient(180deg,#d6b8780d,transparent);border-color:#b8975966;box-shadow:0 14px 36px #0005}
+.hall-doors .door-plaque{border-radius:0;background:#181820;border-color:#a88b5a77}
+.door-room-glimpse .cinematic-room-art{width:100%;height:100%;object-fit:cover}
+.approach-preview .cinematic-room-art{width:100%;height:100%;object-fit:cover}
+.door-approach-scene:has(.cinematic-room-art) .approach-preview{background:#15151a}
+.door-approach-scene:has(.cinematic-room-art) .approach-preview img{object-position:center 48%;filter:saturate(.9) contrast(1.06)}
+.cinematic-room-art{filter:saturate(.94) contrast(1.035)}
+@keyframes feastPhotoDrift{to{transform:scale(1.055) translateX(-.35%)}}
+@media(max-width:1000px){.welcome-feast{gap:23px;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr)}.first-step-links{grid-template-columns:repeat(2,minmax(0,1fr))}.first-step-links button:nth-child(3){border-left:0}}
+@media(max-width:720px){.home-hero{margin:-4px -3px 0;min-height:480px;background-position:60% center}.home-hero .display{font-size:58px}.welcome-feast{grid-template-columns:1fr;gap:14px;margin:29px 0 34px}.feast-image{height:250px}.feast-copy{padding:0 2px}.feast-copy h2{font-size:34px}.home-quest{align-items:flex-start;flex-direction:column;gap:14px;margin-bottom:34px}.home-quest .button{align-self:flex-start}.first-step-links{grid-template-columns:1fr 1fr}.first-step-links button:nth-child(odd){border-left:0}.first-step-links button:nth-child(even){border-left:1px solid var(--line)}.hall-doors .hall-door{background:linear-gradient(160deg,#1b1a20,#17171c);border:1px solid var(--line);border-radius:6px;box-shadow:none}.hall-doors .hall-door:hover{background:#25232a;border-color:#b89759}}
+@media(max-width:440px){.home-hero{min-height:440px}.home-hero .display{font-size:48px}.home-hero .hero-caption{font-size:7px;right:12px}.feast-image{height:215px}.feast-image-caption b{font-size:18px}.first-step-links{grid-template-columns:1fr}.first-step-links button+button{border-left:0}.home-quest h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.feast-image>.room-scene{animation:none!important}}
